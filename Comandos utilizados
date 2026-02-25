@@ -1,0 +1,71 @@
+Comandos practica 4.1
+
+1)sudo su
+
+2)sudo dnf install httpd
+
+3)sudo systemcttl enable httpd /start/ status
+
+4) sudo mkdir -p /var/www/holam/HTML
+
+5) sudo nano /var/www/holam/HTML/index.html = copiar el código de la paguina web
+
+6) clear
+
+7) sudo nano /etc/httpd/conf.d/holam.conf = copiar
+
+8) sudo nano /etc/httpd/conf/httpd.conf = cambiar al puerto 80
+
+9) sudo systemctl restart httpd
+
+10) http://120.0.0.1
+
+11) sudo mkdi -p /var/www/infop/HTML
+
+12)sudo nano /var/www/infop/HTML/index.html =copiar información
+
+13)sudo nano /etc/httpd/conf.d/infop.conf = copiar infomacion
+
+14)sudo nano /etc/httpd/conf/httpd.conf = cambiar al puerto 8080
+
+15) sudo systemctl  restart httpd 
+
+
+
+ 4.3 servidor de impresora
+
+1) sudo su
+
+2) sudo dnf install cups cups-pdf ghostscript
+
+3) sudo systemctl enable/start/status/ cups 
+
+4)sudo firewall-cmd --permanent --add-service=ipp success
+
+5)sudo firewall-cmd --permanent --add-service=ipp-client
+
+6)sudo firewall-cmd --permanent --add-service=mdns
+
+7)sudo firewall-cmd --reload
+
+8)sudo nano /etc/cups/cupsd.conf
+
+#)listen localhost = Port 631
+
+#)Debajo de Order allow,deny poner 
+
+Allow all
+
+allow all
+
+allow all
+
+allow all
+
+9) sudo systemctl restart cups 
+
+10) ifconfig para ver ip 
+
+11)ir al navegador y poner http:// ip: 631
+
+
